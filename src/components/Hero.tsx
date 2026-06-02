@@ -12,14 +12,6 @@ export default function Hero() {
       {/* Video Background */}
       <div className="absolute inset-0 z-0">
         <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-black/80 z-10" />
-        {/* Placeholder for video - replace with actual video URL */}
-        <div
-          className="w-full h-full bg-cover bg-center"
-          style={{
-            backgroundImage: `url('https://images.unsplash.com/photo-1561651823-34feb02250e4?w=1920&q=80')`,
-          }}
-        />
-        {/* Alternative: Use video element when you have the actual video
         <video
           autoPlay
           loop
@@ -29,7 +21,6 @@ export default function Hero() {
         >
           <source src="/hero-video.mp4" type="video/mp4" />
         </video>
-        */}
       </div>
 
       {/* Steam Effect Canvas */}
@@ -37,7 +28,6 @@ export default function Hero() {
 
       {/* Hero Content */}
       <div className="relative z-20 text-center px-6 max-w-5xl mx-auto">
-        {/* Brand Logo */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
@@ -52,7 +42,6 @@ export default function Hero() {
           </span>
         </motion.div>
 
-        {/* Tagline */}
         <motion.p
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
@@ -62,7 +51,6 @@ export default function Hero() {
           Lezzetin Altın Standardı
         </motion.p>
 
-        {/* Description */}
         <motion.p
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
@@ -73,7 +61,6 @@ export default function Hero() {
           Taze malzemeler, özel soslar ve ustalıkla hazırlanmış dönerlerimizle tanışın.
         </motion.p>
 
-        {/* CTA Buttons */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
@@ -98,7 +85,6 @@ export default function Hero() {
           </motion.a>
         </motion.div>
 
-        {/* Scroll Indicator */}
         <motion.div
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
@@ -115,7 +101,6 @@ export default function Hero() {
         </motion.div>
       </div>
 
-      {/* Decorative Elements */}
       <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-[#0A0A0A] to-transparent z-20" />
     </section>
   );
