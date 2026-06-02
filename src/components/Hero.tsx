@@ -17,7 +17,8 @@ export default function Hero() {
           loop
           muted
           playsInline
-          className="w-full h-full object-cover"
+          controls={false}
+          className="w-full h-full object-cover pointer-events-none"
         >
           <source src="/hero-video.mp4" type="video/mp4" />
         </video>
